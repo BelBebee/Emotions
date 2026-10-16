@@ -1,0 +1,4 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv emotions/Scripts/python.exe",
+    "jupyter.defaultKernel": "venv-emotions"
+}

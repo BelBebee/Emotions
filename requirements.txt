@@ -1,0 +1,46 @@
+# Core scientific stack
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+joblib
+tabulate
+pyarrow
+
+# Computer vision and image processing
+opencv-python
+Pillow
+
+# Notebook / app support
+jupyter
+ipykernel
+streamlit
+
+# GPU-ready deep learning for Windows CUDA
+# Install with:
+#   "c:/Users/bel/Desktop/GIM/Emotions/.venv emotions/Scripts/python.exe" -m pip install --upgrade pip
+#   "c:/Users/bel/Desktop/GIM/Emotions/.venv emotions/Scripts/python.exe" -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+#   "c:/Users/bel/Desktop/GIM/Emotions/.venv emotions/Scripts/python.exe" -m pip install -r requirements.txt
+
+# Deep learning libraries
+torch
+torchvision
+torchaudio
+tensorflow
+keras
+
+# Utilities
+python-dotenv
+requests
+
+# NLP / transformers
+transformers
+sentencepiece
+accelerate
+huggingface_hub
+fsspec
+
+# Audio processing
+librosa
+soundfile

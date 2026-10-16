@@ -1,0 +1,20 @@
+# Modelos entrenados y pesos de Transformers
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Checkpoints y resultados temporales de entrenamiento
+**/checkpoint-*/
+**/checkpoints/
+
+# Entornos virtuales
+.venv*/
+venv/
+env/
+
+# Caché de Python y Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
