@@ -157,13 +157,18 @@ Se profundizó en el comportamiento de RoBERTa explorando tasas mayores ($7\time
 ## 🚀 Guía de Uso
 
 1. **Verificar el entorno de aceleración:**
-   Abre y ejecuta [test_gpu.ipynb](file:///c:/Users/bel/Desktop/GIM/Emotions/test_gpu.ipynb) para comprobar la disponibilidad y memoria de la GPU.
+   Abre y ejecuta [test_gpu.ipynb](./test_gpu.ipynb) para comprobar la disponibilidad y memoria de la GPU.
 
 2. **Ejecutar el estudio de Learning Rate y Semillas:**
-   Abre [GoEmotions_english_v4_lr_study.ipynb](file:///c:/Users/bel/Desktop/GIM/Emotions/GoEmotions_english_v4_lr_study.ipynb) para reproducir el pipeline completo de entrenamiento, búsqueda de umbrales en validación y generación de métricas de test.
+   Abre [GoEmotions_english_v4_lr_study.ipynb](./GoEmotions_english_v4_lr_study.ipynb) para ejecutar la comparación de BERT, RoBERTa y DeBERTa v3, explorar las tasas de aprendizaje y evaluar los modelos con cinco semillas.
 
-3. **Explorar las figuras y reportes generados:**
-   Los gráficos comparativos (gráficos de barras, diagramas de radar y curvas de entrenamiento) se almacenan en:
+3. **Ejecutar el estudio extendido de RoBERTa:**
+   Abre [GoEmotions_english_v5_roberta_lr_epochs.ipynb](./GoEmotions_english_v5_roberta_lr_epochs.ipynb) y ejecútalo de principio a fin. El cuaderno compara la configuración de referencia (tasa de aprendizaje `5e-5`, 8 épocas) con tasas de `7e-5` y `1e-4`, y con entrenamientos de hasta 12 épocas. Reutiliza los resultados del estudio anterior para la comparación entre modelos; no vuelve a entrenar BERT ni DeBERTa v3. Los resultados existentes se omiten para permitir reanudar ejecuciones interrumpidas.
+
+   Los artefactos de este estudio se guardan en `experiments/roberta_lr_epochs/outputs/`. En particular, `lr_epochs_summary.csv` resume las configuraciones, `lr_epochs_per_run.csv` contiene resultados por ejecución y `lr_epochs.png` muestra la comparación gráfica. También se guardan métricas, predicciones y registros de entrenamiento por ejecución. La configuración del experimento está en `experiments/roberta_lr_epochs/config.json`.
+
+4. **Consultar los artefactos del estudio de tasas de aprendizaje:**
+   Los gráficos y reportes del cuaderno v4 se almacenan en `experiments/lr_study/outputs/`, entre ellos:
    - `experiments/lr_study/outputs/comparative_bar_chart.png`
    - `experiments/lr_study/outputs/radar_*.png`
    - `experiments/lr_study/outputs/comparative_summary.csv`
