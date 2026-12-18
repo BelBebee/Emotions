@@ -1,0 +1,73 @@
+{
+  "run_id": "goemotions_sentiments_deberta_lr2e-5_s43",
+  "overall_status": "SUCCESS",
+  "total_duration_s": 326.54,
+  "timestamp": "2026-12-16T12:01:56.183886",
+  "stages": {
+    "Carga y Validación de Datos": {
+      "status": "COMPLETED",
+      "start": 1797418589.6483305,
+      "duration_s": 0.01,
+      "error": null,
+      "summary": {
+        "problem_type": "single_label_classification",
+        "n_labels": 2,
+        "train_rows": 23349,
+        "val_rows": 2921,
+        "test_rows": 2900
+      }
+    },
+    "Tokenización y Carga del Modelo": {
+      "status": "COMPLETED",
+      "start": 1797418589.6632805,
+      "duration_s": 2.44,
+      "error": null,
+      "summary": {
+        "model_id": "microsoft/deberta-v3-base",
+        "max_length": 64,
+        "train_at_max_len_pct": 0.0
+      }
+    },
+    "Entrenamiento": {
+      "status": "COMPLETED",
+      "start": 1797418592.102194,
+      "duration_s": 321.06,
+      "error": null,
+      "summary": {
+        "global_step": 3650,
+        "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\checkpoints\\goemotions_sentiments_deberta_lr2e-5_s43\\checkpoint-2190"
+      }
+    },
+    "Evaluación Final": {
+      "status": "COMPLETED",
+      "start": 1797418913.162028,
+      "duration_s": 2.71,
+      "error": null,
+      "summary": {
+        "val_accuracy": 0.9264,
+        "val_macro_f1": 0.9193,
+        "test_accuracy": 0.9231,
+        "test_macro_f1": 0.9183,
+        "test_weighted_f1": 0.9235,
+        "test_macro_precision": 0.9142,
+        "test_macro_recall": 0.9233
+      }
+    }
+  },
+  "artifacts": {
+    "config": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_deberta_lr2e-5_s43_config.json",
+    "log_history": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_deberta_lr2e-5_s43_log_history.json",
+    "predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_deberta_lr2e-5_s43_predictions.npz",
+    "metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_deberta_lr2e-5_s43_metrics.csv",
+    "confusion_matrix": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_deberta_lr2e-5_s43_confusion_matrix.csv"
+  },
+  "metrics": {
+    "val_accuracy": 0.9264,
+    "val_macro_f1": 0.9193,
+    "test_accuracy": 0.9231,
+    "test_macro_f1": 0.9183,
+    "test_weighted_f1": 0.9235,
+    "test_macro_precision": 0.9142,
+    "test_macro_recall": 0.9233
+  }
+}

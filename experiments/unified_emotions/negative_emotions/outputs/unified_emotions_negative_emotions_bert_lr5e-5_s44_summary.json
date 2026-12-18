@@ -1,0 +1,73 @@
+{
+  "run_id": "unified_emotions_negative_emotions_bert_lr5e-5_s44",
+  "overall_status": "SUCCESS",
+  "total_duration_s": 426.74,
+  "timestamp": "2026-12-17T16:05:46.524250",
+  "stages": {
+    "Carga y Validación de Datos": {
+      "status": "COMPLETED",
+      "start": 1797519519.809641,
+      "duration_s": 0.04,
+      "error": null,
+      "summary": {
+        "problem_type": "single_label_classification",
+        "n_labels": 7,
+        "train_rows": 28000,
+        "val_rows": 3474,
+        "test_rows": 3487
+      }
+    },
+    "Tokenización y Carga del Modelo": {
+      "status": "COMPLETED",
+      "start": 1797519519.8515346,
+      "duration_s": 2.57,
+      "error": null,
+      "summary": {
+        "model_id": "bert-base-uncased",
+        "max_length": 128,
+        "train_at_max_len_pct": 0.77
+      }
+    },
+    "Entrenamiento": {
+      "status": "COMPLETED",
+      "start": 1797519522.4249034,
+      "duration_s": 420.65,
+      "error": null,
+      "summary": {
+        "global_step": 6125,
+        "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\negative_emotions\\checkpoints\\unified_emotions_negative_emotions_bert_lr5e-5_s44\\checkpoint-4375"
+      }
+    },
+    "Evaluación Final": {
+      "status": "COMPLETED",
+      "start": 1797519943.0768492,
+      "duration_s": 3.22,
+      "error": null,
+      "summary": {
+        "val_accuracy": 0.8391,
+        "val_macro_f1": 0.8389,
+        "test_accuracy": 0.8248,
+        "test_macro_f1": 0.8249,
+        "test_weighted_f1": 0.8246,
+        "test_macro_precision": 0.8279,
+        "test_macro_recall": 0.8251
+      }
+    }
+  },
+  "artifacts": {
+    "config": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\negative_emotions\\outputs\\unified_emotions_negative_emotions_bert_lr5e-5_s44_config.json",
+    "log_history": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\negative_emotions\\outputs\\unified_emotions_negative_emotions_bert_lr5e-5_s44_log_history.json",
+    "predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\negative_emotions\\outputs\\unified_emotions_negative_emotions_bert_lr5e-5_s44_predictions.npz",
+    "metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\negative_emotions\\outputs\\unified_emotions_negative_emotions_bert_lr5e-5_s44_metrics.csv",
+    "confusion_matrix": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\negative_emotions\\outputs\\unified_emotions_negative_emotions_bert_lr5e-5_s44_confusion_matrix.csv"
+  },
+  "metrics": {
+    "val_accuracy": 0.8391,
+    "val_macro_f1": 0.8389,
+    "test_accuracy": 0.8248,
+    "test_macro_f1": 0.8249,
+    "test_weighted_f1": 0.8246,
+    "test_macro_precision": 0.8279,
+    "test_macro_recall": 0.8251
+  }
+}

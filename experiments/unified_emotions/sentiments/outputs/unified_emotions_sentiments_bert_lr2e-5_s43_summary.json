@@ -1,0 +1,73 @@
+{
+  "run_id": "unified_emotions_sentiments_bert_lr2e-5_s43",
+  "overall_status": "SUCCESS",
+  "total_duration_s": 1030.29,
+  "timestamp": "2026-12-16T15:44:59.281718",
+  "stages": {
+    "Carga y Validación de Datos": {
+      "status": "COMPLETED",
+      "start": 1797431268.9935746,
+      "duration_s": 0.02,
+      "error": null,
+      "summary": {
+        "problem_type": "single_label_classification",
+        "n_labels": 2,
+        "train_rows": 52000,
+        "val_rows": 6466,
+        "test_rows": 6473
+      }
+    },
+    "Tokenización y Carga del Modelo": {
+      "status": "COMPLETED",
+      "start": 1797431269.0095255,
+      "duration_s": 2.65,
+      "error": null,
+      "summary": {
+        "model_id": "bert-base-uncased",
+        "max_length": 128,
+        "train_at_max_len_pct": 2.61
+      }
+    },
+    "Entrenamiento": {
+      "status": "COMPLETED",
+      "start": 1797431271.6587865,
+      "duration_s": 1020.32,
+      "error": null,
+      "summary": {
+        "global_step": 13000,
+        "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\checkpoints\\unified_emotions_sentiments_bert_lr2e-5_s43\\checkpoint-9750"
+      }
+    },
+    "Evaluación Final": {
+      "status": "COMPLETED",
+      "start": 1797432291.9787424,
+      "duration_s": 7.06,
+      "error": null,
+      "summary": {
+        "val_accuracy": 0.9171,
+        "val_macro_f1": 0.9167,
+        "test_accuracy": 0.9204,
+        "test_macro_f1": 0.9199,
+        "test_weighted_f1": 0.9204,
+        "test_macro_precision": 0.9201,
+        "test_macro_recall": 0.9197
+      }
+    }
+  },
+  "artifacts": {
+    "config": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_bert_lr2e-5_s43_config.json",
+    "log_history": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_bert_lr2e-5_s43_log_history.json",
+    "predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_bert_lr2e-5_s43_predictions.npz",
+    "metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_bert_lr2e-5_s43_metrics.csv",
+    "confusion_matrix": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_bert_lr2e-5_s43_confusion_matrix.csv"
+  },
+  "metrics": {
+    "val_accuracy": 0.9171,
+    "val_macro_f1": 0.9167,
+    "test_accuracy": 0.9204,
+    "test_macro_f1": 0.9199,
+    "test_weighted_f1": 0.9204,
+    "test_macro_precision": 0.9201,
+    "test_macro_recall": 0.9197
+  }
+}

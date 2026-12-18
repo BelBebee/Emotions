@@ -1,0 +1,1491 @@
+{
+    "run_name": "lr_study_unified",
+    "overall_status": "SUCCESS",
+    "total_duration_s": 28391.57,
+    "timestamp": "2026-12-01T17:52:28.560445",
+    "stages": {
+        "Configuración de Entorno y GPU": {
+            "status": "COMPLETED",
+            "start": 1796115558.135134,
+            "duration_s": 2.21,
+            "error": null,
+            "summary": {
+                "device": "cuda",
+                "cuda_version": "12.4",
+                "gpu_name": "NVIDIA GeForce RTX 4070",
+                "gpu_gb": 12.0,
+                "use_fp16": true,
+                "torch": "2.6.0+cu124",
+                "transformers": "5.17.0",
+                "scikit-learn": "1.9.1"
+            }
+        },
+        "Ingestión y Validación de Datos": {
+            "status": "COMPLETED",
+            "start": 1796115560.6682625,
+            "duration_s": 0.53,
+            "error": null,
+            "summary": {
+                "train_rows": 52002,
+                "val_rows": 6501,
+                "test_rows": 6501,
+                "n_classes": 13,
+                "test_long_texts": 181,
+                "normalized": false
+            }
+        },
+        "[bert_len128_lr7e-5_s42] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796115563.6613345,
+            "duration_s": 1.86,
+            "error": null,
+            "summary": {
+                "model_id": "bert-base-uncased",
+                "parameters_M": 109.5,
+                "seed": 42,
+                "learning_rate": 7e-05,
+                "max_length": 128
+            }
+        },
+        "[bert_len128_lr7e-5_s42] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796115565.5261447,
+            "duration_s": 1.14,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[bert_len128_lr7e-5_s42] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796115566.663647,
+            "duration_s": 1106.05,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-9756 | GPU reserved 3.2 GB"
+            }
+        },
+        "[bert_len128_lr7e-5_s42] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796116672.71339,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[bert_len128_lr7e-5_s42] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796116672.7263563,
+            "duration_s": 3.94,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7954,
+                "val_macro_f1": 0.7947,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[bert_len128_lr7e-5_s42] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796116676.6661015,
+            "duration_s": 3.9,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7925,
+                "test_macro_f1": 0.7913
+            }
+        },
+        "[bert_len128_lr1e-4_s42] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796116680.91546,
+            "duration_s": 1.82,
+            "error": null,
+            "summary": {
+                "model_id": "bert-base-uncased",
+                "parameters_M": 109.5,
+                "seed": 42,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[bert_len128_lr1e-4_s42] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796116682.7339563,
+            "duration_s": 1.06,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[bert_len128_lr1e-4_s42] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796116683.7927897,
+            "duration_s": 1093.9,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-13008 | GPU reserved 3.4 GB"
+            }
+        },
+        "[bert_len128_lr1e-4_s42] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796117777.6919336,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[bert_len128_lr1e-4_s42] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796117777.7034006,
+            "duration_s": 3.68,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.8014,
+                "val_macro_f1": 0.801,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[bert_len128_lr1e-4_s42] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796117781.38556,
+            "duration_s": 3.73,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7928,
+                "test_macro_f1": 0.7922
+            }
+        },
+        "[bert_len128_lr7e-5_s43] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796117785.470738,
+            "duration_s": 1.88,
+            "error": null,
+            "summary": {
+                "model_id": "bert-base-uncased",
+                "parameters_M": 109.5,
+                "seed": 43,
+                "learning_rate": 7e-05,
+                "max_length": 128
+            }
+        },
+        "[bert_len128_lr7e-5_s43] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796117787.349611,
+            "duration_s": 0.99,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[bert_len128_lr7e-5_s43] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796117788.3370209,
+            "duration_s": 1086.08,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 3.2 GB"
+            }
+        },
+        "[bert_len128_lr7e-5_s43] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796118874.419265,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[bert_len128_lr7e-5_s43] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796118874.4336436,
+            "duration_s": 3.82,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7948,
+                "val_macro_f1": 0.7948,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[bert_len128_lr7e-5_s43] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796118878.2512069,
+            "duration_s": 3.76,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7954,
+                "test_macro_f1": 0.7951
+            }
+        },
+        "[bert_len128_lr1e-4_s43] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796118882.3119347,
+            "duration_s": 1.74,
+            "error": null,
+            "summary": {
+                "model_id": "bert-base-uncased",
+                "parameters_M": 109.5,
+                "seed": 43,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[bert_len128_lr1e-4_s43] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796118884.0550325,
+            "duration_s": 1.06,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[bert_len128_lr1e-4_s43] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796118885.1161642,
+            "duration_s": 1092.61,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-13008 | GPU reserved 3.2 GB"
+            }
+        },
+        "[bert_len128_lr1e-4_s43] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796119977.7237005,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[bert_len128_lr1e-4_s43] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796119977.7382057,
+            "duration_s": 3.8,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7928,
+                "val_macro_f1": 0.792,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[bert_len128_lr1e-4_s43] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796119981.5409355,
+            "duration_s": 3.76,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7994,
+                "test_macro_f1": 0.7983
+            }
+        },
+        "[roberta_len128_lr7e-5_s42] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796119985.6605403,
+            "duration_s": 2.0,
+            "error": null,
+            "summary": {
+                "model_id": "roberta-base",
+                "parameters_M": 124.7,
+                "seed": 42,
+                "learning_rate": 7e-05,
+                "max_length": 128
+            }
+        },
+        "[roberta_len128_lr7e-5_s42] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796119987.6585267,
+            "duration_s": 0.71,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.64,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[roberta_len128_lr7e-5_s42] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796119988.36769,
+            "duration_s": 1174.25,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-13008 | GPU reserved 3.7 GB"
+            }
+        },
+        "[roberta_len128_lr7e-5_s42] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796121162.621964,
+            "duration_s": 0.02,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[roberta_len128_lr7e-5_s42] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796121162.636999,
+            "duration_s": 3.78,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.795,
+                "val_macro_f1": 0.7939,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[roberta_len128_lr7e-5_s42] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796121166.4197915,
+            "duration_s": 3.8,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7951,
+                "test_macro_f1": 0.7947
+            }
+        },
+        "[roberta_len128_lr1e-4_s42] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796121170.542572,
+            "duration_s": 1.83,
+            "error": null,
+            "summary": {
+                "model_id": "roberta-base",
+                "parameters_M": 124.7,
+                "seed": 42,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[roberta_len128_lr1e-4_s42] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796121172.3743474,
+            "duration_s": 0.69,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.64,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[roberta_len128_lr1e-4_s42] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796121173.0659778,
+            "duration_s": 1122.04,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-13008 | GPU reserved 3.7 GB"
+            }
+        },
+        "[roberta_len128_lr1e-4_s42] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796122295.104963,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[roberta_len128_lr1e-4_s42] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796122295.118435,
+            "duration_s": 3.66,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7922,
+                "val_macro_f1": 0.7919,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[roberta_len128_lr1e-4_s42] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796122298.7814956,
+            "duration_s": 3.64,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.788,
+                "test_macro_f1": 0.7871
+            }
+        },
+        "[roberta_len128_lr7e-5_s43] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796122302.7794654,
+            "duration_s": 1.85,
+            "error": null,
+            "summary": {
+                "model_id": "roberta-base",
+                "parameters_M": 124.7,
+                "seed": 43,
+                "learning_rate": 7e-05,
+                "max_length": 128
+            }
+        },
+        "[roberta_len128_lr7e-5_s43] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796122304.6263447,
+            "duration_s": 0.64,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.64,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[roberta_len128_lr7e-5_s43] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796122305.2682388,
+            "duration_s": 1162.88,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 3.7 GB"
+            }
+        },
+        "[roberta_len128_lr7e-5_s43] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796123468.150742,
+            "duration_s": 0.02,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[roberta_len128_lr7e-5_s43] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796123468.1677296,
+            "duration_s": 3.81,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.796,
+                "val_macro_f1": 0.7952,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[roberta_len128_lr7e-5_s43] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796123471.983309,
+            "duration_s": 3.73,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7899,
+                "test_macro_f1": 0.7888
+            }
+        },
+        "[roberta_len128_lr1e-4_s43] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796123476.097217,
+            "duration_s": 1.87,
+            "error": null,
+            "summary": {
+                "model_id": "roberta-base",
+                "parameters_M": 124.7,
+                "seed": 43,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[roberta_len128_lr1e-4_s43] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796123477.9709084,
+            "duration_s": 0.67,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.64,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[roberta_len128_lr1e-4_s43] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796123478.643372,
+            "duration_s": 1128.28,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-13008 | GPU reserved 3.7 GB"
+            }
+        },
+        "[roberta_len128_lr1e-4_s43] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796124606.926657,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[roberta_len128_lr1e-4_s43] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796124606.941177,
+            "duration_s": 4.21,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7882,
+                "val_macro_f1": 0.7875,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[roberta_len128_lr1e-4_s43] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796124611.1482084,
+            "duration_s": 4.39,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7888,
+                "test_macro_f1": 0.7882
+            }
+        },
+        "[deberta_len128_lr7e-5_s42] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796124615.8817694,
+            "duration_s": 2.15,
+            "error": null,
+            "summary": {
+                "model_id": "microsoft/deberta-v3-base",
+                "parameters_M": 184.4,
+                "seed": 42,
+                "learning_rate": 7e-05,
+                "max_length": 128
+            }
+        },
+        "[deberta_len128_lr7e-5_s42] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796124618.0376308,
+            "duration_s": 1.0,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[deberta_len128_lr7e-5_s42] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796124619.0363057,
+            "duration_s": 1882.79,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-13008 | GPU reserved 6.9 GB"
+            }
+        },
+        "[deberta_len128_lr7e-5_s42] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796126501.828172,
+            "duration_s": 0.03,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[deberta_len128_lr7e-5_s42] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796126501.8571424,
+            "duration_s": 6.33,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.8043,
+                "val_macro_f1": 0.804,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[deberta_len128_lr7e-5_s42] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796126508.1832154,
+            "duration_s": 6.15,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.8031,
+                "test_macro_f1": 0.803
+            }
+        },
+        "[deberta_len128_lr1e-4_s42] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796126514.806455,
+            "duration_s": 1.9,
+            "error": null,
+            "summary": {
+                "model_id": "microsoft/deberta-v3-base",
+                "parameters_M": 184.4,
+                "seed": 42,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[deberta_len128_lr1e-4_s42] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796126516.7103932,
+            "duration_s": 1.08,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[deberta_len128_lr1e-4_s42] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796126517.789119,
+            "duration_s": 1863.18,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 6.9 GB"
+            }
+        },
+        "[deberta_len128_lr1e-4_s42] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796128380.9733276,
+            "duration_s": 0.04,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[deberta_len128_lr1e-4_s42] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796128381.0158517,
+            "duration_s": 6.26,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.8082,
+                "val_macro_f1": 0.8076,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[deberta_len128_lr1e-4_s42] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796128387.2752073,
+            "duration_s": 6.01,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.8036,
+                "test_macro_f1": 0.8028
+            }
+        },
+        "[deberta_len128_lr7e-5_s43] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796128393.760211,
+            "duration_s": 1.93,
+            "error": null,
+            "summary": {
+                "model_id": "microsoft/deberta-v3-base",
+                "parameters_M": 184.4,
+                "seed": 43,
+                "learning_rate": 7e-05,
+                "max_length": 128
+            }
+        },
+        "[deberta_len128_lr7e-5_s43] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796128395.6900697,
+            "duration_s": 1.08,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[deberta_len128_lr7e-5_s43] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796128396.7723734,
+            "duration_s": 1829.96,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 6.9 GB"
+            }
+        },
+        "[deberta_len128_lr7e-5_s43] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796130226.7310803,
+            "duration_s": 0.03,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[deberta_len128_lr7e-5_s43] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796130226.7594085,
+            "duration_s": 6.28,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.802,
+                "val_macro_f1": 0.8013,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[deberta_len128_lr7e-5_s43] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796130233.038058,
+            "duration_s": 6.03,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.8042,
+                "test_macro_f1": 0.8033
+            }
+        },
+        "[deberta_len128_lr1e-4_s43] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796130239.5483055,
+            "duration_s": 1.97,
+            "error": null,
+            "summary": {
+                "model_id": "microsoft/deberta-v3-base",
+                "parameters_M": 184.4,
+                "seed": 43,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[deberta_len128_lr1e-4_s43] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796130241.5222661,
+            "duration_s": 1.06,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[deberta_len128_lr1e-4_s43] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796130242.5772681,
+            "duration_s": 1800.09,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-13008 | GPU reserved 6.9 GB"
+            }
+        },
+        "[deberta_len128_lr1e-4_s43] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796132042.6645143,
+            "duration_s": 0.02,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[deberta_len128_lr1e-4_s43] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796132042.6904562,
+            "duration_s": 6.13,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.8053,
+                "val_macro_f1": 0.8049,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[deberta_len128_lr1e-4_s43] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796132048.8155713,
+            "duration_s": 5.98,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.801,
+                "test_macro_f1": 0.8005
+            }
+        },
+        "[bert_len128_lr1e-4_s44] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796132056.363049,
+            "duration_s": 1.79,
+            "error": null,
+            "summary": {
+                "model_id": "bert-base-uncased",
+                "parameters_M": 109.5,
+                "seed": 44,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[bert_len128_lr1e-4_s44] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796132058.1501586,
+            "duration_s": 1.02,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[bert_len128_lr1e-4_s44] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796132059.1725702,
+            "duration_s": 1067.53,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 3.2 GB"
+            }
+        },
+        "[bert_len128_lr1e-4_s44] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796133126.700304,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[bert_len128_lr1e-4_s44] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796133126.7132576,
+            "duration_s": 3.73,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7957,
+                "val_macro_f1": 0.7951,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[bert_len128_lr1e-4_s44] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796133130.443151,
+            "duration_s": 3.68,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.8031,
+                "test_macro_f1": 0.8024
+            }
+        },
+        "[bert_len128_lr1e-4_s45] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796133134.4164438,
+            "duration_s": 1.74,
+            "error": null,
+            "summary": {
+                "model_id": "bert-base-uncased",
+                "parameters_M": 109.5,
+                "seed": 45,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[bert_len128_lr1e-4_s45] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796133136.1541555,
+            "duration_s": 1.03,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[bert_len128_lr1e-4_s45] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796133137.188537,
+            "duration_s": 1065.4,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 3.2 GB"
+            }
+        },
+        "[bert_len128_lr1e-4_s45] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796134202.5915723,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[bert_len128_lr1e-4_s45] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796134202.6035469,
+            "duration_s": 3.71,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7906,
+                "val_macro_f1": 0.79,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[bert_len128_lr1e-4_s45] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796134206.314323,
+            "duration_s": 3.69,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7939,
+                "test_macro_f1": 0.7934
+            }
+        },
+        "[bert_len128_lr1e-4_s46] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796134210.3018262,
+            "duration_s": 1.66,
+            "error": null,
+            "summary": {
+                "model_id": "bert-base-uncased",
+                "parameters_M": 109.5,
+                "seed": 46,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[bert_len128_lr1e-4_s46] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796134211.9651933,
+            "duration_s": 1.02,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[bert_len128_lr1e-4_s46] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796134212.9827578,
+            "duration_s": 1065.22,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 3.2 GB"
+            }
+        },
+        "[bert_len128_lr1e-4_s46] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796135278.20107,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[bert_len128_lr1e-4_s46] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796135278.2140265,
+            "duration_s": 3.73,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7982,
+                "val_macro_f1": 0.798,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[bert_len128_lr1e-4_s46] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796135281.9488235,
+            "duration_s": 3.72,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7923,
+                "test_macro_f1": 0.792
+            }
+        },
+        "[roberta_len128_lr7e-5_s44] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796135285.9911373,
+            "duration_s": 1.81,
+            "error": null,
+            "summary": {
+                "model_id": "roberta-base",
+                "parameters_M": 124.7,
+                "seed": 44,
+                "learning_rate": 7e-05,
+                "max_length": 128
+            }
+        },
+        "[roberta_len128_lr7e-5_s44] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796135287.8032014,
+            "duration_s": 0.84,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.64,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[roberta_len128_lr7e-5_s44] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796135288.6393266,
+            "duration_s": 1124.71,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-13008 | GPU reserved 3.6 GB"
+            }
+        },
+        "[roberta_len128_lr7e-5_s44] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796136413.3447728,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[roberta_len128_lr7e-5_s44] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796136413.3577316,
+            "duration_s": 3.74,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7874,
+                "val_macro_f1": 0.7868,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[roberta_len128_lr7e-5_s44] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796136417.0979884,
+            "duration_s": 3.71,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7948,
+                "test_macro_f1": 0.7936
+            }
+        },
+        "[roberta_len128_lr7e-5_s45] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796136421.107035,
+            "duration_s": 1.79,
+            "error": null,
+            "summary": {
+                "model_id": "roberta-base",
+                "parameters_M": 124.7,
+                "seed": 45,
+                "learning_rate": 7e-05,
+                "max_length": 128
+            }
+        },
+        "[roberta_len128_lr7e-5_s45] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796136422.8950982,
+            "duration_s": 0.82,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.64,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[roberta_len128_lr7e-5_s45] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796136423.7189732,
+            "duration_s": 1122.74,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-9756 | GPU reserved 3.7 GB"
+            }
+        },
+        "[roberta_len128_lr7e-5_s45] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796137546.4593785,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[roberta_len128_lr7e-5_s45] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796137546.47235,
+            "duration_s": 3.75,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.797,
+                "val_macro_f1": 0.7955,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[roberta_len128_lr7e-5_s45] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796137550.224705,
+            "duration_s": 3.72,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7914,
+                "test_macro_f1": 0.79
+            }
+        },
+        "[roberta_len128_lr7e-5_s46] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796137554.2426722,
+            "duration_s": 1.83,
+            "error": null,
+            "summary": {
+                "model_id": "roberta-base",
+                "parameters_M": 124.7,
+                "seed": 46,
+                "learning_rate": 7e-05,
+                "max_length": 128
+            }
+        },
+        "[roberta_len128_lr7e-5_s46] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796137556.0708034,
+            "duration_s": 0.79,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.64,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[roberta_len128_lr7e-5_s46] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796137556.8612833,
+            "duration_s": 981.5,
+            "error": null,
+            "summary": {
+                "global_step": 11382,
+                "best_checkpoint": "checkpoint-8130 | GPU reserved 3.5 GB"
+            }
+        },
+        "[roberta_len128_lr7e-5_s46] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796138538.3656273,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[roberta_len128_lr7e-5_s46] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796138538.3790946,
+            "duration_s": 3.75,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7906,
+                "val_macro_f1": 0.7904,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[roberta_len128_lr7e-5_s46] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796138542.130236,
+            "duration_s": 3.71,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7934,
+                "test_macro_f1": 0.7928
+            }
+        },
+        "[deberta_len128_lr1e-4_s44] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796138546.1465394,
+            "duration_s": 1.87,
+            "error": null,
+            "summary": {
+                "model_id": "microsoft/deberta-v3-base",
+                "parameters_M": 184.4,
+                "seed": 44,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[deberta_len128_lr1e-4_s44] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796138548.0195148,
+            "duration_s": 0.97,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[deberta_len128_lr1e-4_s44] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796138548.988745,
+            "duration_s": 1784.14,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 6.8 GB"
+            }
+        },
+        "[deberta_len128_lr1e-4_s44] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796140333.1259456,
+            "duration_s": 0.03,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[deberta_len128_lr1e-4_s44] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796140333.152372,
+            "duration_s": 6.14,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.8013,
+                "val_macro_f1": 0.8007,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[deberta_len128_lr1e-4_s44] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796140339.2931387,
+            "duration_s": 5.93,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.8037,
+                "test_macro_f1": 0.8029
+            }
+        },
+        "[deberta_len128_lr1e-4_s45] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796140345.6691823,
+            "duration_s": 1.86,
+            "error": null,
+            "summary": {
+                "model_id": "microsoft/deberta-v3-base",
+                "parameters_M": 184.4,
+                "seed": 45,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[deberta_len128_lr1e-4_s45] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796140347.5252252,
+            "duration_s": 1.02,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[deberta_len128_lr1e-4_s45] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796140348.5450475,
+            "duration_s": 1782.32,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 6.9 GB"
+            }
+        },
+        "[deberta_len128_lr1e-4_s45] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796142130.864626,
+            "duration_s": 0.03,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[deberta_len128_lr1e-4_s45] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796142130.8930502,
+            "duration_s": 6.09,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.801,
+                "val_macro_f1": 0.801,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[deberta_len128_lr1e-4_s45] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796142136.9867237,
+            "duration_s": 5.94,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.8014,
+                "test_macro_f1": 0.8011
+            }
+        },
+        "[deberta_len128_lr1e-4_s46] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1796142143.3547082,
+            "duration_s": 1.86,
+            "error": null,
+            "summary": {
+                "model_id": "microsoft/deberta-v3-base",
+                "parameters_M": 184.4,
+                "seed": 46,
+                "learning_rate": 0.0001,
+                "max_length": 128
+            }
+        },
+        "[deberta_len128_lr1e-4_s46] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1796142145.2157865,
+            "duration_s": 1.03,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[deberta_len128_lr1e-4_s46] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1796142146.245396,
+            "duration_s": 1782.07,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "best_checkpoint": "checkpoint-11382 | GPU reserved 6.9 GB"
+            }
+        },
+        "[deberta_len128_lr1e-4_s46] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1796143928.3116539,
+            "duration_s": 0.03,
+            "error": null,
+            "summary": {
+                "path": "not saved (predictions are kept)"
+            }
+        },
+        "[deberta_len128_lr1e-4_s46] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1796143928.3375676,
+            "duration_s": 6.14,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.8013,
+                "val_macro_f1": 0.8016,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[deberta_len128_lr1e-4_s46] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1796143934.4759133,
+            "duration_s": 5.92,
+            "error": null,
+            "summary": {
+                "test_accuracy": 0.7996,
+                "test_macro_f1": 0.7998
+            }
+        }
+    },
+    "artifacts": {
+        "bert_len128_lr7e-5_s42_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\bert_len128_lr7e-5_s42_predictions.npz",
+        "bert_len128_lr1e-4_s42_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\bert_len128_lr1e-4_s42_predictions.npz",
+        "bert_len128_lr7e-5_s43_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\bert_len128_lr7e-5_s43_predictions.npz",
+        "bert_len128_lr1e-4_s43_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\bert_len128_lr1e-4_s43_predictions.npz",
+        "roberta_len128_lr7e-5_s42_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\roberta_len128_lr7e-5_s42_predictions.npz",
+        "roberta_len128_lr1e-4_s42_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\roberta_len128_lr1e-4_s42_predictions.npz",
+        "roberta_len128_lr7e-5_s43_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\roberta_len128_lr7e-5_s43_predictions.npz",
+        "roberta_len128_lr1e-4_s43_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\roberta_len128_lr1e-4_s43_predictions.npz",
+        "deberta_len128_lr7e-5_s42_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\deberta_len128_lr7e-5_s42_predictions.npz",
+        "deberta_len128_lr1e-4_s42_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\deberta_len128_lr1e-4_s42_predictions.npz",
+        "deberta_len128_lr7e-5_s43_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\deberta_len128_lr7e-5_s43_predictions.npz",
+        "deberta_len128_lr1e-4_s43_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\deberta_len128_lr1e-4_s43_predictions.npz",
+        "bert_len128_lr1e-4_s44_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\bert_len128_lr1e-4_s44_predictions.npz",
+        "bert_len128_lr1e-4_s45_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\bert_len128_lr1e-4_s45_predictions.npz",
+        "bert_len128_lr1e-4_s46_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\bert_len128_lr1e-4_s46_predictions.npz",
+        "roberta_len128_lr7e-5_s44_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\roberta_len128_lr7e-5_s44_predictions.npz",
+        "roberta_len128_lr7e-5_s45_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\roberta_len128_lr7e-5_s45_predictions.npz",
+        "roberta_len128_lr7e-5_s46_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\roberta_len128_lr7e-5_s46_predictions.npz",
+        "deberta_len128_lr1e-4_s44_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\deberta_len128_lr1e-4_s44_predictions.npz",
+        "deberta_len128_lr1e-4_s45_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\deberta_len128_lr1e-4_s45_predictions.npz",
+        "deberta_len128_lr1e-4_s46_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\experiments\\lr_study_unified\\outputs\\deberta_len128_lr1e-4_s46_predictions.npz"
+    },
+    "metrics": {
+        "bert_len128_lr7e-5_s42_accuracy": 0.7925,
+        "bert_len128_lr7e-5_s42_macro_f1": 0.7913,
+        "bert_len128_lr1e-4_s42_accuracy": 0.7928,
+        "bert_len128_lr1e-4_s42_macro_f1": 0.7922,
+        "bert_len128_lr7e-5_s43_accuracy": 0.7954,
+        "bert_len128_lr7e-5_s43_macro_f1": 0.7951,
+        "bert_len128_lr1e-4_s43_accuracy": 0.7994,
+        "bert_len128_lr1e-4_s43_macro_f1": 0.7983,
+        "roberta_len128_lr7e-5_s42_accuracy": 0.7951,
+        "roberta_len128_lr7e-5_s42_macro_f1": 0.7947,
+        "roberta_len128_lr1e-4_s42_accuracy": 0.788,
+        "roberta_len128_lr1e-4_s42_macro_f1": 0.7871,
+        "roberta_len128_lr7e-5_s43_accuracy": 0.7899,
+        "roberta_len128_lr7e-5_s43_macro_f1": 0.7888,
+        "roberta_len128_lr1e-4_s43_accuracy": 0.7888,
+        "roberta_len128_lr1e-4_s43_macro_f1": 0.7882,
+        "deberta_len128_lr7e-5_s42_accuracy": 0.8031,
+        "deberta_len128_lr7e-5_s42_macro_f1": 0.803,
+        "deberta_len128_lr1e-4_s42_accuracy": 0.8036,
+        "deberta_len128_lr1e-4_s42_macro_f1": 0.8028,
+        "deberta_len128_lr7e-5_s43_accuracy": 0.8042,
+        "deberta_len128_lr7e-5_s43_macro_f1": 0.8033,
+        "deberta_len128_lr1e-4_s43_accuracy": 0.801,
+        "deberta_len128_lr1e-4_s43_macro_f1": 0.8005,
+        "bert_len128_lr1e-4_s44_accuracy": 0.8031,
+        "bert_len128_lr1e-4_s44_macro_f1": 0.8024,
+        "bert_len128_lr1e-4_s45_accuracy": 0.7939,
+        "bert_len128_lr1e-4_s45_macro_f1": 0.7934,
+        "bert_len128_lr1e-4_s46_accuracy": 0.7923,
+        "bert_len128_lr1e-4_s46_macro_f1": 0.792,
+        "roberta_len128_lr7e-5_s44_accuracy": 0.7948,
+        "roberta_len128_lr7e-5_s44_macro_f1": 0.7936,
+        "roberta_len128_lr7e-5_s45_accuracy": 0.7914,
+        "roberta_len128_lr7e-5_s45_macro_f1": 0.79,
+        "roberta_len128_lr7e-5_s46_accuracy": 0.7934,
+        "roberta_len128_lr7e-5_s46_macro_f1": 0.7928,
+        "deberta_len128_lr1e-4_s44_accuracy": 0.8037,
+        "deberta_len128_lr1e-4_s44_macro_f1": 0.8029,
+        "deberta_len128_lr1e-4_s45_accuracy": 0.8014,
+        "deberta_len128_lr1e-4_s45_macro_f1": 0.8011,
+        "deberta_len128_lr1e-4_s46_accuracy": 0.7996,
+        "deberta_len128_lr1e-4_s46_macro_f1": 0.7998
+    }
+}

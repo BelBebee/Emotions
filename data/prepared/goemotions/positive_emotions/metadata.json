@@ -1,0 +1,47 @@
+{
+  "dataset": "goemotions",
+  "task": "positive_emotions",
+  "problem_type": "multi_label_classification",
+  "classes": [
+    "admiration",
+    "amusement",
+    "approval",
+    "caring",
+    "desire",
+    "excitement",
+    "gratitude",
+    "joy",
+    "love",
+    "optimism",
+    "pride",
+    "relief"
+  ],
+  "label2id": {
+    "admiration": 0,
+    "amusement": 1,
+    "approval": 2,
+    "caring": 3,
+    "desire": 4,
+    "excitement": 5,
+    "gratitude": 6,
+    "joy": 7,
+    "love": 8,
+    "optimism": 9,
+    "pride": 10,
+    "relief": 11
+  },
+  "id2label": {
+    "0": "admiration",
+    "1": "amusement",
+    "2": "approval",
+    "3": "caring",
+    "4": "desire",
+    "5": "excitement",
+    "6": "gratitude",
+    "7": "joy",
+    "8": "love",
+    "9": "optimism",
+    "10": "pride",
+    "11": "relief"
+  }
+}

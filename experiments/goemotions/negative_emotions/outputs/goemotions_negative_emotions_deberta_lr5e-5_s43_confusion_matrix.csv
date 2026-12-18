@@ -1,0 +1,12 @@
+class,tp,fp,fn,tn
+anger,128,81,50,808
+annoyance,198,250,73,546
+disappointment,66,112,61,828
+disapproval,168,109,65,725
+disgust,61,37,46,923
+embarrassment,14,10,15,1028
+fear,51,17,20,979
+grief,1,2,3,1061
+nervousness,8,10,9,1040
+remorse,44,19,4,1000
+sadness,102,76,27,862

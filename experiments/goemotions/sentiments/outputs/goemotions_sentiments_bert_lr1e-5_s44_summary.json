@@ -1,0 +1,73 @@
+{
+  "run_id": "goemotions_sentiments_bert_lr1e-5_s44",
+  "overall_status": "SUCCESS",
+  "total_duration_s": 123.0,
+  "timestamp": "2026-12-17T09:41:50.164671",
+  "stages": {
+    "Carga y Validación de Datos": {
+      "status": "COMPLETED",
+      "start": 1797496787.1932313,
+      "duration_s": 0.24,
+      "error": null,
+      "summary": {
+        "problem_type": "single_label_classification",
+        "n_labels": 2,
+        "train_rows": 23349,
+        "val_rows": 2921,
+        "test_rows": 2900
+      }
+    },
+    "Tokenización y Carga del Modelo": {
+      "status": "COMPLETED",
+      "start": 1797496787.4300938,
+      "duration_s": 2.59,
+      "error": null,
+      "summary": {
+        "model_id": "bert-base-uncased",
+        "max_length": 64,
+        "train_at_max_len_pct": 0.0
+      }
+    },
+    "Entrenamiento": {
+      "status": "COMPLETED",
+      "start": 1797496790.0218627,
+      "duration_s": 118.21,
+      "error": null,
+      "summary": {
+        "global_step": 2190,
+        "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\checkpoints\\goemotions_sentiments_bert_lr1e-5_s44\\checkpoint-730"
+      }
+    },
+    "Evaluación Final": {
+      "status": "COMPLETED",
+      "start": 1797496908.233639,
+      "duration_s": 1.71,
+      "error": null,
+      "summary": {
+        "val_accuracy": 0.9144,
+        "val_macro_f1": 0.9072,
+        "test_accuracy": 0.9224,
+        "test_macro_f1": 0.9175,
+        "test_weighted_f1": 0.9228,
+        "test_macro_precision": 0.9135,
+        "test_macro_recall": 0.9226
+      }
+    }
+  },
+  "artifacts": {
+    "config": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_bert_lr1e-5_s44_config.json",
+    "log_history": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_bert_lr1e-5_s44_log_history.json",
+    "predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_bert_lr1e-5_s44_predictions.npz",
+    "metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_bert_lr1e-5_s44_metrics.csv",
+    "confusion_matrix": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\sentiments\\outputs\\goemotions_sentiments_bert_lr1e-5_s44_confusion_matrix.csv"
+  },
+  "metrics": {
+    "val_accuracy": 0.9144,
+    "val_macro_f1": 0.9072,
+    "test_accuracy": 0.9224,
+    "test_macro_f1": 0.9175,
+    "test_weighted_f1": 0.9228,
+    "test_macro_precision": 0.9135,
+    "test_macro_recall": 0.9226
+  }
+}

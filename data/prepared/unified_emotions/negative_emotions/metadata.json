@@ -1,0 +1,32 @@
+{
+  "dataset": "unified_emotions",
+  "task": "negative_emotions",
+  "problem_type": "single_label_classification",
+  "classes": [
+    "anger",
+    "disgust",
+    "fear",
+    "guilt",
+    "pessimism",
+    "sadness",
+    "shame"
+  ],
+  "label2id": {
+    "anger": 0,
+    "disgust": 1,
+    "fear": 2,
+    "guilt": 3,
+    "pessimism": 4,
+    "sadness": 5,
+    "shame": 6
+  },
+  "id2label": {
+    "0": "anger",
+    "1": "disgust",
+    "2": "fear",
+    "3": "guilt",
+    "4": "pessimism",
+    "5": "sadness",
+    "6": "shame"
+  }
+}

@@ -1,0 +1,7 @@
+class,precision,recall,f1_score,support
+anticipation,0.7547,0.7258,0.74,496
+joy,0.8834,0.818,0.8494,500
+love,0.9482,0.99,0.9686,499
+optimism,0.77,0.8198,0.7941,494
+surprise,0.9148,0.902,0.9084,500
+trust,0.7431,0.7565,0.7498,497

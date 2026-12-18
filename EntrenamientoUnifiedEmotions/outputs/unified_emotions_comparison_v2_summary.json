@@ -1,0 +1,307 @@
+{
+    "run_name": "unified_emotions_comparison_v2",
+    "overall_status": "SUCCESS",
+    "total_duration_s": 4100.2,
+    "timestamp": "2026-11-12T11:31:34.140674",
+    "stages": {
+        "Configuración de Entorno y GPU": {
+            "status": "COMPLETED",
+            "start": 1794475397.0462887,
+            "duration_s": 2.74,
+            "error": null,
+            "summary": {
+                "device": "cuda",
+                "cuda_version": "12.4",
+                "gpu_name": "NVIDIA GeForce RTX 4070",
+                "use_fp16": true,
+                "torch": "2.6.0+cu124",
+                "transformers": "5.17.0",
+                "scikit-learn": "1.9.1"
+            }
+        },
+        "Ingestión y Validación de Datos": {
+            "status": "COMPLETED",
+            "start": 1794475400.15534,
+            "duration_s": 0.24,
+            "error": null,
+            "summary": {
+                "train_rows": 52002,
+                "val_rows": 6501,
+                "test_rows": 6501,
+                "total_rows": 65004,
+                "n_classes": 13
+            }
+        },
+        "BERT — Inicio del Experimento": {
+            "status": "COMPLETED",
+            "start": 1794475402.8044276,
+            "duration_s": 0.0,
+            "error": null
+        },
+        "[bert] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1794475402.8044276,
+            "duration_s": 2.14,
+            "error": null,
+            "summary": {
+                "model_id": "bert-base-uncased",
+                "dtype": "torch.float32",
+                "parameters_M": 109.5,
+                "seed": 42
+            }
+        },
+        "[bert] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1794475404.941188,
+            "duration_s": 1.16,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[bert] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1794475406.1037724,
+            "duration_s": 1080.41,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "train_loss": 0.4396,
+                "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\results\\bert\\checkpoint-11382"
+            }
+        },
+        "[bert] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1794476486.5123076,
+            "duration_s": 0.18,
+            "error": null,
+            "summary": {
+                "path": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\bert"
+            }
+        },
+        "[bert] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1794476486.6885505,
+            "duration_s": 3.73,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.776,
+                "val_macro_f1": 0.776,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[bert] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1794476490.4142606,
+            "duration_s": 3.7,
+            "error": null,
+            "summary": {
+                "test_samples": 6501
+            }
+        },
+        "[bert] Evaluación Final": {
+            "status": "COMPLETED",
+            "start": 1794476494.1128378,
+            "duration_s": 0.02,
+            "error": null,
+            "summary": {
+                "accuracy": 0.7782,
+                "macro_f1": 0.7783,
+                "weighted_f1": 0.7783
+            }
+        },
+        "RoBERTa — Inicio del Experimento": {
+            "status": "COMPLETED",
+            "start": 1794476494.3290608,
+            "duration_s": 0.0,
+            "error": null
+        },
+        "[roberta] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1794476494.3300607,
+            "duration_s": 1.99,
+            "error": null,
+            "summary": {
+                "model_id": "roberta-base",
+                "dtype": "torch.float32",
+                "parameters_M": 124.7,
+                "seed": 42
+            }
+        },
+        "[roberta] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1794476496.3194437,
+            "duration_s": 0.62,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.64,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[roberta] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1794476496.9384167,
+            "duration_s": 1130.65,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "train_loss": 0.4899,
+                "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\results\\roberta\\checkpoint-11382"
+            }
+        },
+        "[roberta] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1794477627.5867496,
+            "duration_s": 0.23,
+            "error": null,
+            "summary": {
+                "path": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\roberta"
+            }
+        },
+        "[roberta] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1794477627.8175292,
+            "duration_s": 3.81,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7802,
+                "val_macro_f1": 0.7794,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[roberta] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1794477631.6272326,
+            "duration_s": 3.73,
+            "error": null,
+            "summary": {
+                "test_samples": 6501
+            }
+        },
+        "[roberta] Evaluación Final": {
+            "status": "COMPLETED",
+            "start": 1794477635.3544579,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "accuracy": 0.7782,
+                "macro_f1": 0.778,
+                "weighted_f1": 0.778
+            }
+        },
+        "DeBERTa — Inicio del Experimento": {
+            "status": "COMPLETED",
+            "start": 1794477635.581643,
+            "duration_s": 0.0,
+            "error": null
+        },
+        "[deberta] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1794477635.581643,
+            "duration_s": 2.11,
+            "error": null,
+            "summary": {
+                "model_id": "microsoft/deberta-v3-base",
+                "dtype": "torch.float32",
+                "parameters_M": 184.4,
+                "seed": 42
+            }
+        },
+        "[deberta] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1794477637.6874418,
+            "duration_s": 0.91,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 2.62,
+                "test_at_max_length_pct": 2.78
+            }
+        },
+        "[deberta] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1794477638.5956252,
+            "duration_s": 1838.47,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "train_loss": 0.5115,
+                "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\results\\deberta\\checkpoint-9756"
+            }
+        },
+        "[deberta] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1794479477.0628936,
+            "duration_s": 0.36,
+            "error": null,
+            "summary": {
+                "path": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\deberta"
+            }
+        },
+        "[deberta] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1794479477.421317,
+            "duration_s": 6.17,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7871,
+                "val_macro_f1": 0.7868,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[deberta] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1794479483.5888605,
+            "duration_s": 5.96,
+            "error": null,
+            "summary": {
+                "test_samples": 6501
+            }
+        },
+        "[deberta] Evaluación Final": {
+            "status": "COMPLETED",
+            "start": 1794479489.5506394,
+            "duration_s": 0.02,
+            "error": null,
+            "summary": {
+                "accuracy": 0.775,
+                "macro_f1": 0.7741,
+                "weighted_f1": 0.7741
+            }
+        }
+    },
+    "artifacts": {
+        "bert_dir": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\bert",
+        "bert_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\bert_predictions.npz",
+        "bert_metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\bert_metrics.csv",
+        "bert_confusion_matrix_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\bert_confusion_matrix.csv",
+        "roberta_dir": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\roberta",
+        "roberta_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\roberta_predictions.npz",
+        "roberta_metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\roberta_metrics.csv",
+        "roberta_confusion_matrix_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\roberta_confusion_matrix.csv",
+        "deberta_dir": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\deberta",
+        "deberta_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\deberta_predictions.npz",
+        "deberta_metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\deberta_metrics.csv",
+        "deberta_confusion_matrix_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\deberta_confusion_matrix.csv"
+    },
+    "metrics": {
+        "bert_accuracy": 0.7782,
+        "bert_macro_f1": 0.7783,
+        "bert_weighted_f1": 0.7783,
+        "roberta_accuracy": 0.7782,
+        "roberta_macro_f1": 0.778,
+        "roberta_weighted_f1": 0.778,
+        "deberta_accuracy": 0.775,
+        "deberta_macro_f1": 0.7741,
+        "deberta_weighted_f1": 0.7741
+    }
+}

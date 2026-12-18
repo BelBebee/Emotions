@@ -1,0 +1,73 @@
+{
+  "run_id": "unified_emotions_positive_emotions_roberta_lr7e-5_s44",
+  "overall_status": "SUCCESS",
+  "total_duration_s": 543.9,
+  "timestamp": "2026-12-17T14:56:06.538157",
+  "stages": {
+    "Carga y Validación de Datos": {
+      "status": "COMPLETED",
+      "start": 1797515222.6611154,
+      "duration_s": 0.03,
+      "error": null,
+      "summary": {
+        "problem_type": "single_label_classification",
+        "n_labels": 6,
+        "train_rows": 24000,
+        "val_rows": 2992,
+        "test_rows": 2986
+      }
+    },
+    "Tokenización y Carga del Modelo": {
+      "status": "COMPLETED",
+      "start": 1797515222.6940043,
+      "duration_s": 2.31,
+      "error": null,
+      "summary": {
+        "model_id": "roberta-base",
+        "max_length": 128,
+        "train_at_max_len_pct": 4.77
+      }
+    },
+    "Entrenamiento": {
+      "status": "COMPLETED",
+      "start": 1797515225.0007546,
+      "duration_s": 537.72,
+      "error": null,
+      "summary": {
+        "global_step": 6000,
+        "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\positive_emotions\\checkpoints\\unified_emotions_positive_emotions_roberta_lr7e-5_s44\\checkpoint-6000"
+      }
+    },
+    "Evaluación Final": {
+      "status": "COMPLETED",
+      "start": 1797515762.7179725,
+      "duration_s": 3.58,
+      "error": null,
+      "summary": {
+        "val_accuracy": 0.8376,
+        "val_macro_f1": 0.8374,
+        "test_accuracy": 0.8225,
+        "test_macro_f1": 0.8211,
+        "test_weighted_f1": 0.8213,
+        "test_macro_precision": 0.8206,
+        "test_macro_recall": 0.8223
+      }
+    }
+  },
+  "artifacts": {
+    "config": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\positive_emotions\\outputs\\unified_emotions_positive_emotions_roberta_lr7e-5_s44_config.json",
+    "log_history": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\positive_emotions\\outputs\\unified_emotions_positive_emotions_roberta_lr7e-5_s44_log_history.json",
+    "predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\positive_emotions\\outputs\\unified_emotions_positive_emotions_roberta_lr7e-5_s44_predictions.npz",
+    "metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\positive_emotions\\outputs\\unified_emotions_positive_emotions_roberta_lr7e-5_s44_metrics.csv",
+    "confusion_matrix": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\positive_emotions\\outputs\\unified_emotions_positive_emotions_roberta_lr7e-5_s44_confusion_matrix.csv"
+  },
+  "metrics": {
+    "val_accuracy": 0.8376,
+    "val_macro_f1": 0.8374,
+    "test_accuracy": 0.8225,
+    "test_macro_f1": 0.8211,
+    "test_weighted_f1": 0.8213,
+    "test_macro_precision": 0.8206,
+    "test_macro_recall": 0.8223
+  }
+}

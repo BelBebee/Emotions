@@ -1,0 +1,17 @@
+{
+  "dataset": "unified_emotions",
+  "task": "sentiments",
+  "problem_type": "single_label_classification",
+  "classes": [
+    "negative",
+    "positive"
+  ],
+  "label2id": {
+    "negative": 0,
+    "positive": 1
+  },
+  "id2label": {
+    "0": "negative",
+    "1": "positive"
+  }
+}

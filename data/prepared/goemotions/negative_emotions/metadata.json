@@ -1,0 +1,44 @@
+{
+  "dataset": "goemotions",
+  "task": "negative_emotions",
+  "problem_type": "multi_label_classification",
+  "classes": [
+    "anger",
+    "annoyance",
+    "disappointment",
+    "disapproval",
+    "disgust",
+    "embarrassment",
+    "fear",
+    "grief",
+    "nervousness",
+    "remorse",
+    "sadness"
+  ],
+  "label2id": {
+    "anger": 0,
+    "annoyance": 1,
+    "disappointment": 2,
+    "disapproval": 3,
+    "disgust": 4,
+    "embarrassment": 5,
+    "fear": 6,
+    "grief": 7,
+    "nervousness": 8,
+    "remorse": 9,
+    "sadness": 10
+  },
+  "id2label": {
+    "0": "anger",
+    "1": "annoyance",
+    "2": "disappointment",
+    "3": "disapproval",
+    "4": "disgust",
+    "5": "embarrassment",
+    "6": "fear",
+    "7": "grief",
+    "8": "nervousness",
+    "9": "remorse",
+    "10": "sadness"
+  }
+}

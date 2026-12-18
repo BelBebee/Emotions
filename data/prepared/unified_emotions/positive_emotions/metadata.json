@@ -1,0 +1,29 @@
+{
+  "dataset": "unified_emotions",
+  "task": "positive_emotions",
+  "problem_type": "single_label_classification",
+  "classes": [
+    "anticipation",
+    "joy",
+    "love",
+    "optimism",
+    "surprise",
+    "trust"
+  ],
+  "label2id": {
+    "anticipation": 0,
+    "joy": 1,
+    "love": 2,
+    "optimism": 3,
+    "surprise": 4,
+    "trust": 5
+  },
+  "id2label": {
+    "0": "anticipation",
+    "1": "joy",
+    "2": "love",
+    "3": "optimism",
+    "4": "surprise",
+    "5": "trust"
+  }
+}

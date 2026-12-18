@@ -1,0 +1,517 @@
+{
+  "unified_emotions": {
+    "dataset": "unified_emotions",
+    "tasks": {
+      "sentiments": {
+        "classes": [
+          "negative",
+          "positive"
+        ],
+        "splits": {
+          "train": {
+            "rows": 52000,
+            "class_counts": {
+              "negative": 28000,
+              "positive": 24000
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 2006,
+              "conflict_norm_groups": 302
+            }
+          },
+          "validation": {
+            "rows": 6466,
+            "class_counts": {
+              "negative": 3474,
+              "positive": 2992
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 240,
+              "conflict_norm_groups": 39
+            }
+          },
+          "test": {
+            "rows": 6473,
+            "class_counts": {
+              "negative": 3487,
+              "positive": 2986
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 261,
+              "conflict_norm_groups": 38
+            }
+          }
+        },
+        "cross_split_overlaps": {
+          "train__validation": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "train__test": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "validation__test": {
+            "exact": 0,
+            "normalized": 0
+          }
+        }
+      },
+      "positive_emotions": {
+        "classes": [
+          "anticipation",
+          "joy",
+          "love",
+          "optimism",
+          "surprise",
+          "trust"
+        ],
+        "splits": {
+          "train": {
+            "rows": 24000,
+            "class_counts": {
+              "anticipation": 4000,
+              "joy": 4000,
+              "love": 4000,
+              "optimism": 4000,
+              "surprise": 4000,
+              "trust": 4000
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 805,
+              "conflict_norm_groups": 464
+            }
+          },
+          "validation": {
+            "rows": 2992,
+            "class_counts": {
+              "anticipation": 499,
+              "joy": 500,
+              "love": 500,
+              "optimism": 493,
+              "surprise": 500,
+              "trust": 500
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 90,
+              "conflict_norm_groups": 55
+            }
+          },
+          "test": {
+            "rows": 2986,
+            "class_counts": {
+              "anticipation": 496,
+              "joy": 500,
+              "love": 499,
+              "optimism": 494,
+              "surprise": 500,
+              "trust": 497
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 92,
+              "conflict_norm_groups": 55
+            }
+          }
+        },
+        "cross_split_overlaps": {
+          "train__validation": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "train__test": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "validation__test": {
+            "exact": 0,
+            "normalized": 0
+          }
+        }
+      },
+      "negative_emotions": {
+        "classes": [
+          "anger",
+          "disgust",
+          "fear",
+          "guilt",
+          "pessimism",
+          "sadness",
+          "shame"
+        ],
+        "splits": {
+          "train": {
+            "rows": 28000,
+            "class_counts": {
+              "anger": 4000,
+              "disgust": 4000,
+              "fear": 4000,
+              "guilt": 4000,
+              "pessimism": 4000,
+              "sadness": 4000,
+              "shame": 4000
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 899,
+              "conflict_norm_groups": 336
+            }
+          },
+          "validation": {
+            "rows": 3474,
+            "class_counts": {
+              "anger": 500,
+              "disgust": 496,
+              "fear": 500,
+              "guilt": 500,
+              "pessimism": 478,
+              "sadness": 500,
+              "shame": 500
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 111,
+              "conflict_norm_groups": 39
+            }
+          },
+          "test": {
+            "rows": 3487,
+            "class_counts": {
+              "anger": 500,
+              "disgust": 499,
+              "fear": 500,
+              "guilt": 500,
+              "pessimism": 487,
+              "sadness": 500,
+              "shame": 501
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 131,
+              "conflict_norm_groups": 34
+            }
+          }
+        },
+        "cross_split_overlaps": {
+          "train__validation": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "train__test": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "validation__test": {
+            "exact": 0,
+            "normalized": 0
+          }
+        }
+      }
+    },
+    "empty_after_norm_removed": {
+      "train": 2,
+      "validation": 0,
+      "test": 0
+    },
+    "post_norm_cross_split_removed": {
+      "validation": 35,
+      "test": 28
+    }
+  },
+  "goemotions": {
+    "dataset": "goemotions",
+    "filtering_summary": {
+      "train": {
+        "raw_rows": 43410,
+        "categories": {
+          "pure_pos": 15216,
+          "only_neu": 12823,
+          "pure_neg": 8133,
+          "only_amb_or_amb_neu": 4160,
+          "pos_plus_amb_or_neu": 1372,
+          "neg_plus_amb_or_neu": 884,
+          "mixed_pos_neg": 822
+        }
+      },
+      "validation": {
+        "raw_rows": 5426,
+        "categories": {
+          "pure_pos": 1941,
+          "only_neu": 1592,
+          "pure_neg": 1014,
+          "only_amb_or_amb_neu": 497,
+          "pos_plus_amb_or_neu": 155,
+          "mixed_pos_neg": 123,
+          "neg_plus_amb_or_neu": 104
+        }
+      },
+      "test": {
+        "raw_rows": 5427,
+        "categories": {
+          "pure_pos": 1863,
+          "only_neu": 1606,
+          "pure_neg": 1070,
+          "only_amb_or_amb_neu": 533,
+          "pos_plus_amb_or_neu": 163,
+          "neg_plus_amb_or_neu": 114,
+          "mixed_pos_neg": 78
+        }
+      }
+    },
+    "leakage_removed": {
+      "validation": 34,
+      "test": 33
+    },
+    "tasks": {
+      "sentiments": {
+        "classes": [
+          "negative",
+          "positive"
+        ],
+        "splits": {
+          "train": {
+            "rows": 23349,
+            "class_counts": {
+              "negative": 8133,
+              "positive": 15216
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 146,
+              "conflict_norm_groups": 1
+            }
+          },
+          "validation": {
+            "rows": 2921,
+            "class_counts": {
+              "negative": 1010,
+              "positive": 1911
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 2,
+              "conflict_norm_groups": 0
+            }
+          },
+          "test": {
+            "rows": 2900,
+            "class_counts": {
+              "negative": 1067,
+              "positive": 1833
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 0,
+              "conflict_norm_groups": 0
+            }
+          }
+        },
+        "cross_split_overlaps": {
+          "train__validation": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "train__test": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "validation__test": {
+            "exact": 0,
+            "normalized": 0
+          }
+        }
+      },
+      "positive_emotions": {
+        "classes": [
+          "admiration",
+          "amusement",
+          "approval",
+          "caring",
+          "desire",
+          "excitement",
+          "gratitude",
+          "joy",
+          "love",
+          "optimism",
+          "pride",
+          "relief"
+        ],
+        "splits": {
+          "train": {
+            "rows": 15216,
+            "total_label_occurrences": 17687,
+            "labels_per_text": 1.162,
+            "class_counts": {
+              "admiration": 3750,
+              "amusement": 2030,
+              "approval": 2468,
+              "caring": 899,
+              "desire": 540,
+              "excitement": 742,
+              "gratitude": 2461,
+              "joy": 1316,
+              "love": 1921,
+              "optimism": 1330,
+              "pride": 100,
+              "relief": 130
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 124,
+              "conflict_norm_groups": 21
+            }
+          },
+          "validation": {
+            "rows": 1911,
+            "total_label_occurrences": 2201,
+            "labels_per_text": 1.152,
+            "class_counts": {
+              "admiration": 436,
+              "amusement": 254,
+              "approval": 337,
+              "caring": 118,
+              "desire": 69,
+              "excitement": 80,
+              "gratitude": 319,
+              "joy": 159,
+              "love": 220,
+              "optimism": 178,
+              "pride": 15,
+              "relief": 16
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 2,
+              "conflict_norm_groups": 1
+            }
+          },
+          "test": {
+            "rows": 1833,
+            "total_label_occurrences": 2111,
+            "labels_per_text": 1.152,
+            "class_counts": {
+              "admiration": 455,
+              "amusement": 227,
+              "approval": 301,
+              "caring": 120,
+              "desire": 71,
+              "excitement": 85,
+              "gratitude": 315,
+              "joy": 147,
+              "love": 207,
+              "optimism": 158,
+              "pride": 15,
+              "relief": 10
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 0,
+              "conflict_norm_groups": 0
+            }
+          }
+        },
+        "cross_split_overlaps": {
+          "train__validation": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "train__test": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "validation__test": {
+            "exact": 0,
+            "normalized": 0
+          }
+        }
+      },
+      "negative_emotions": {
+        "classes": [
+          "anger",
+          "annoyance",
+          "disappointment",
+          "disapproval",
+          "disgust",
+          "embarrassment",
+          "fear",
+          "grief",
+          "nervousness",
+          "remorse",
+          "sadness"
+        ],
+        "splits": {
+          "train": {
+            "rows": 8133,
+            "total_label_occurrences": 9335,
+            "labels_per_text": 1.148,
+            "class_counts": {
+              "anger": 1395,
+              "annoyance": 2058,
+              "disappointment": 1024,
+              "disapproval": 1704,
+              "disgust": 686,
+              "embarrassment": 247,
+              "fear": 499,
+              "grief": 67,
+              "nervousness": 132,
+              "remorse": 441,
+              "sadness": 1082
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 21,
+              "conflict_norm_groups": 10
+            }
+          },
+          "validation": {
+            "rows": 1010,
+            "total_label_occurrences": 1176,
+            "labels_per_text": 1.164,
+            "class_counts": {
+              "anger": 167,
+              "annoyance": 258,
+              "disappointment": 132,
+              "disapproval": 249,
+              "disgust": 82,
+              "embarrassment": 27,
+              "fear": 72,
+              "grief": 9,
+              "nervousness": 15,
+              "remorse": 51,
+              "sadness": 114
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 0,
+              "conflict_norm_groups": 0
+            }
+          },
+          "test": {
+            "rows": 1067,
+            "total_label_occurrences": 1214,
+            "labels_per_text": 1.138,
+            "class_counts": {
+              "anger": 178,
+              "annoyance": 271,
+              "disappointment": 127,
+              "disapproval": 233,
+              "disgust": 107,
+              "embarrassment": 29,
+              "fear": 71,
+              "grief": 4,
+              "nervousness": 17,
+              "remorse": 48,
+              "sadness": 129
+            },
+            "intra_duplicates": {
+              "duplicate_norm_rows": 0,
+              "conflict_norm_groups": 0
+            }
+          }
+        },
+        "cross_split_overlaps": {
+          "train__validation": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "train__test": {
+            "exact": 0,
+            "normalized": 0
+          },
+          "validation__test": {
+            "exact": 0,
+            "normalized": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+dataset,task,pair,exact_agreement_mean,exact_agreement_std
+goemotions,sentiments,BERT vs RoBERTa,94.74,0.58
+goemotions,sentiments,BERT vs DeBERTa v3,94.43,0.39
+goemotions,sentiments,RoBERTa vs DeBERTa v3,94.92,0.33
+goemotions,positive_emotions,BERT vs RoBERTa,78.19,0.46
+goemotions,positive_emotions,BERT vs DeBERTa v3,74.73,0.64
+goemotions,positive_emotions,RoBERTa vs DeBERTa v3,75.69,0.95
+goemotions,negative_emotions,BERT vs RoBERTa,57.71,1.67
+goemotions,negative_emotions,BERT vs DeBERTa v3,50.8,3.24
+goemotions,negative_emotions,RoBERTa vs DeBERTa v3,56.72,2.38
+unified_emotions,sentiments,BERT vs RoBERTa,94.25,0.17
+unified_emotions,sentiments,BERT vs DeBERTa v3,94.54,0.22
+unified_emotions,sentiments,RoBERTa vs DeBERTa v3,95.02,0.14
+unified_emotions,positive_emotions,BERT vs RoBERTa,87.74,0.51
+unified_emotions,positive_emotions,BERT vs DeBERTa v3,88.21,0.5
+unified_emotions,positive_emotions,RoBERTa vs DeBERTa v3,87.98,0.35
+unified_emotions,negative_emotions,BERT vs RoBERTa,87.11,0.99
+unified_emotions,negative_emotions,BERT vs DeBERTa v3,86.22,1.63
+unified_emotions,negative_emotions,RoBERTa vs DeBERTa v3,86.88,1.0

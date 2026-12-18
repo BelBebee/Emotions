@@ -1,0 +1,19 @@
+dataset,task,comparison,mean_diff_macro_f1,std_diff,wins_first
+goemotions,sentiments,DeBERTa v3 - RoBERTa,-0.0008,0.0041,2/5
+goemotions,sentiments,DeBERTa v3 - BERT,-0.0014,0.0038,1/5
+goemotions,sentiments,RoBERTa - BERT,-0.0005,0.0023,1/5
+goemotions,positive_emotions,DeBERTa v3 - RoBERTa,-0.009,0.0049,0/5
+goemotions,positive_emotions,DeBERTa v3 - BERT,-0.0086,0.0097,1/5
+goemotions,positive_emotions,RoBERTa - BERT,0.0004,0.0094,2/5
+goemotions,negative_emotions,DeBERTa v3 - RoBERTa,-0.0159,0.0081,0/5
+goemotions,negative_emotions,DeBERTa v3 - BERT,-0.0089,0.0176,1/5
+goemotions,negative_emotions,RoBERTa - BERT,0.007,0.0182,3/5
+unified_emotions,sentiments,DeBERTa v3 - RoBERTa,0.0047,0.0021,5/5
+unified_emotions,sentiments,DeBERTa v3 - BERT,0.0072,0.0038,5/5
+unified_emotions,sentiments,RoBERTa - BERT,0.0025,0.0044,4/5
+unified_emotions,positive_emotions,DeBERTa v3 - RoBERTa,0.0097,0.0082,4/5
+unified_emotions,positive_emotions,DeBERTa v3 - BERT,-0.0002,0.0088,4/5
+unified_emotions,positive_emotions,RoBERTa - BERT,-0.0099,0.0052,0/5
+unified_emotions,negative_emotions,DeBERTa v3 - RoBERTa,0.0098,0.0074,5/5
+unified_emotions,negative_emotions,DeBERTa v3 - BERT,0.0068,0.0025,5/5
+unified_emotions,negative_emotions,RoBERTa - BERT,-0.003,0.0061,2/5

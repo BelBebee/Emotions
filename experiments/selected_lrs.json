@@ -1,0 +1,164 @@
+{
+  "goemotions__sentiments__bert": {
+    "dataset": "goemotions",
+    "task": "sentiments",
+    "arch": "bert",
+    "selected_lr": 1e-05,
+    "val_macro_f1_mean": 0.9149,
+    "val_macro_f1_std": 0.0032,
+    "n_seeds": 2
+  },
+  "goemotions__sentiments__roberta": {
+    "dataset": "goemotions",
+    "task": "sentiments",
+    "arch": "roberta",
+    "selected_lr": 1e-05,
+    "val_macro_f1_mean": 0.9174,
+    "val_macro_f1_std": 0.0,
+    "n_seeds": 2
+  },
+  "goemotions__sentiments__deberta": {
+    "dataset": "goemotions",
+    "task": "sentiments",
+    "arch": "deberta",
+    "selected_lr": 2e-05,
+    "val_macro_f1_mean": 0.9194,
+    "val_macro_f1_std": 0.0002,
+    "n_seeds": 2
+  },
+  "goemotions__positive_emotions__bert": {
+    "dataset": "goemotions",
+    "task": "positive_emotions",
+    "arch": "bert",
+    "selected_lr": 2e-05,
+    "val_macro_f1_mean": 0.6941,
+    "val_macro_f1_std": 0.0064,
+    "n_seeds": 2
+  },
+  "goemotions__positive_emotions__roberta": {
+    "dataset": "goemotions",
+    "task": "positive_emotions",
+    "arch": "roberta",
+    "selected_lr": 1e-05,
+    "val_macro_f1_mean": 0.7067,
+    "val_macro_f1_std": 0.0033,
+    "n_seeds": 2
+  },
+  "goemotions__positive_emotions__deberta": {
+    "dataset": "goemotions",
+    "task": "positive_emotions",
+    "arch": "deberta",
+    "selected_lr": 5e-05,
+    "val_macro_f1_mean": 0.7002,
+    "val_macro_f1_std": 0.0028,
+    "n_seeds": 2
+  },
+  "goemotions__negative_emotions__bert": {
+    "dataset": "goemotions",
+    "task": "negative_emotions",
+    "arch": "bert",
+    "selected_lr": 1e-05,
+    "val_macro_f1_mean": 0.6362,
+    "val_macro_f1_std": 0.0008,
+    "n_seeds": 2
+  },
+  "goemotions__negative_emotions__roberta": {
+    "dataset": "goemotions",
+    "task": "negative_emotions",
+    "arch": "roberta",
+    "selected_lr": 1e-05,
+    "val_macro_f1_mean": 0.6454,
+    "val_macro_f1_std": 0.0002,
+    "n_seeds": 2
+  },
+  "goemotions__negative_emotions__deberta": {
+    "dataset": "goemotions",
+    "task": "negative_emotions",
+    "arch": "deberta",
+    "selected_lr": 3e-05,
+    "val_macro_f1_mean": 0.6396,
+    "val_macro_f1_std": 0.0144,
+    "n_seeds": 2
+  },
+  "unified_emotions__sentiments__bert": {
+    "dataset": "unified_emotions",
+    "task": "sentiments",
+    "arch": "bert",
+    "selected_lr": 5e-05,
+    "val_macro_f1_mean": 0.9201,
+    "val_macro_f1_std": 0.0012,
+    "n_seeds": 2
+  },
+  "unified_emotions__sentiments__roberta": {
+    "dataset": "unified_emotions",
+    "task": "sentiments",
+    "arch": "roberta",
+    "selected_lr": 3e-05,
+    "val_macro_f1_mean": 0.9203,
+    "val_macro_f1_std": 0.0031,
+    "n_seeds": 2
+  },
+  "unified_emotions__sentiments__deberta": {
+    "dataset": "unified_emotions",
+    "task": "sentiments",
+    "arch": "deberta",
+    "selected_lr": 5e-05,
+    "val_macro_f1_mean": 0.9268,
+    "val_macro_f1_std": 0.0008,
+    "n_seeds": 2
+  },
+  "unified_emotions__positive_emotions__bert": {
+    "dataset": "unified_emotions",
+    "task": "positive_emotions",
+    "arch": "bert",
+    "selected_lr": 7e-05,
+    "val_macro_f1_mean": 0.8397,
+    "val_macro_f1_std": 0.0008,
+    "n_seeds": 2
+  },
+  "unified_emotions__positive_emotions__roberta": {
+    "dataset": "unified_emotions",
+    "task": "positive_emotions",
+    "arch": "roberta",
+    "selected_lr": 7e-05,
+    "val_macro_f1_mean": 0.8347,
+    "val_macro_f1_std": 0.0015,
+    "n_seeds": 2
+  },
+  "unified_emotions__positive_emotions__deberta": {
+    "dataset": "unified_emotions",
+    "task": "positive_emotions",
+    "arch": "deberta",
+    "selected_lr": 7e-05,
+    "val_macro_f1_mean": 0.8396,
+    "val_macro_f1_std": 0.0069,
+    "n_seeds": 2
+  },
+  "unified_emotions__negative_emotions__bert": {
+    "dataset": "unified_emotions",
+    "task": "negative_emotions",
+    "arch": "bert",
+    "selected_lr": 5e-05,
+    "val_macro_f1_mean": 0.8447,
+    "val_macro_f1_std": 0.0067,
+    "n_seeds": 2
+  },
+  "unified_emotions__negative_emotions__roberta": {
+    "dataset": "unified_emotions",
+    "task": "negative_emotions",
+    "arch": "roberta",
+    "selected_lr": 5e-05,
+    "val_macro_f1_mean": 0.836,
+    "val_macro_f1_std": 0.0012,
+    "n_seeds": 2
+  },
+  "unified_emotions__negative_emotions__deberta": {
+    "dataset": "unified_emotions",
+    "task": "negative_emotions",
+    "arch": "deberta",
+    "selected_lr": 5e-05,
+    "val_macro_f1_mean": 0.8554,
+    "val_macro_f1_std": 0.0055,
+    "n_seeds": 2
+  }
+}

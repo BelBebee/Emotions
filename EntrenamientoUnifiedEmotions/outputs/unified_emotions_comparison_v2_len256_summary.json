@@ -1,0 +1,322 @@
+{
+    "run_name": "unified_emotions_comparison_v2_len256",
+    "overall_status": "SUCCESS",
+    "total_duration_s": 12849.05,
+    "timestamp": "2026-11-12T16:19:30.116355",
+    "stages": {
+        "Configuración de Entorno y GPU": {
+            "status": "COMPLETED",
+            "start": 1794483922.2286315,
+            "duration_s": 2.33,
+            "error": null,
+            "summary": {
+                "device": "cuda",
+                "cuda_version": "12.4",
+                "gpu_name": "NVIDIA GeForce RTX 4070",
+                "use_fp16": true,
+                "torch": "2.6.0+cu124",
+                "transformers": "5.17.0",
+                "scikit-learn": "1.9.1"
+            }
+        },
+        "Ingestión y Validación de Datos": {
+            "status": "COMPLETED",
+            "start": 1794483924.8719242,
+            "duration_s": 0.24,
+            "error": null,
+            "summary": {
+                "train_rows": 52002,
+                "val_rows": 6501,
+                "test_rows": 6501,
+                "total_rows": 65004,
+                "n_classes": 13
+            }
+        },
+        "BERT — Inicio del Experimento": {
+            "status": "COMPLETED",
+            "start": 1794483927.205179,
+            "duration_s": 0.0,
+            "error": null
+        },
+        "[bert_len256] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1794483927.205179,
+            "duration_s": 2.24,
+            "error": null,
+            "summary": {
+                "model_id": "bert-base-uncased",
+                "dtype": "torch.float32",
+                "parameters_M": 109.5,
+                "seed": 42,
+                "max_length": 256
+            }
+        },
+        "[bert_len256] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1794483929.4408092,
+            "duration_s": 1.12,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 0.61,
+                "train_at_max_length_pct_anticipation_trust": {
+                    "anticipation": 5.2,
+                    "trust": 1.7
+                },
+                "test_at_max_length_pct": 0.68
+            }
+        },
+        "[bert_len256] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1794483930.5574906,
+            "duration_s": 1462.93,
+            "error": null,
+            "summary": {
+                "global_step": 11382,
+                "train_loss": 0.4872,
+                "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\results\\bert_len256\\checkpoint-8130"
+            }
+        },
+        "[bert_len256] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1794485393.4921966,
+            "duration_s": 0.19,
+            "error": null,
+            "summary": {
+                "path": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\bert_len256"
+            }
+        },
+        "[bert_len256] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1794485393.6839547,
+            "duration_s": 6.92,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7774,
+                "val_macro_f1": 0.7775,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[bert_len256] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1794485400.6029952,
+            "duration_s": 6.87,
+            "error": null,
+            "summary": {
+                "test_samples": 6501
+            }
+        },
+        "[bert_len256] Evaluación Final": {
+            "status": "COMPLETED",
+            "start": 1794485407.472447,
+            "duration_s": 0.02,
+            "error": null,
+            "summary": {
+                "accuracy": 0.7816,
+                "macro_f1": 0.7817,
+                "weighted_f1": 0.7817
+            }
+        },
+        "RoBERTa — Inicio del Experimento": {
+            "status": "COMPLETED",
+            "start": 1794485407.7142384,
+            "duration_s": 0.0,
+            "error": null
+        },
+        "[roberta_len256] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1794485407.7152386,
+            "duration_s": 1.83,
+            "error": null,
+            "summary": {
+                "model_id": "roberta-base",
+                "dtype": "torch.float32",
+                "parameters_M": 124.7,
+                "seed": 42,
+                "max_length": 256
+            }
+        },
+        "[roberta_len256] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1794485409.548273,
+            "duration_s": 0.65,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 0.9,
+                "train_at_max_length_pct_anticipation_trust": {
+                    "anticipation": 7.0,
+                    "trust": 2.6
+                },
+                "test_at_max_length_pct": 0.98
+            }
+        },
+        "[roberta_len256] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1794485410.1946592,
+            "duration_s": 1714.63,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "train_loss": 0.482,
+                "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\results\\roberta_len256\\checkpoint-11382"
+            }
+        },
+        "[roberta_len256] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1794487124.825918,
+            "duration_s": 0.24,
+            "error": null,
+            "summary": {
+                "path": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\roberta_len256"
+            }
+        },
+        "[roberta_len256] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1794487125.0690765,
+            "duration_s": 6.33,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7822,
+                "val_macro_f1": 0.7813,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[roberta_len256] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1794487131.402266,
+            "duration_s": 6.16,
+            "error": null,
+            "summary": {
+                "test_samples": 6501
+            }
+        },
+        "[roberta_len256] Evaluación Final": {
+            "status": "COMPLETED",
+            "start": 1794487137.5641832,
+            "duration_s": 0.01,
+            "error": null,
+            "summary": {
+                "accuracy": 0.7803,
+                "macro_f1": 0.7798,
+                "weighted_f1": 0.7798
+            }
+        },
+        "DeBERTa — Inicio del Experimento": {
+            "status": "COMPLETED",
+            "start": 1794487137.7965262,
+            "duration_s": 0.0,
+            "error": null
+        },
+        "[deberta_len256] Tokenización y Carga del Modelo": {
+            "status": "COMPLETED",
+            "start": 1794487137.7965262,
+            "duration_s": 2.04,
+            "error": null,
+            "summary": {
+                "model_id": "microsoft/deberta-v3-base",
+                "dtype": "torch.float32",
+                "parameters_M": 184.4,
+                "seed": 42,
+                "max_length": 256
+            }
+        },
+        "[deberta_len256] Preparación de Datasets": {
+            "status": "COMPLETED",
+            "start": 1794487139.8337991,
+            "duration_s": 0.99,
+            "error": null,
+            "summary": {
+                "train": 52002,
+                "val": 6501,
+                "test": 6501,
+                "train_at_max_length_pct": 0.3,
+                "train_at_max_length_pct_anticipation_trust": {
+                    "anticipation": 2.7,
+                    "trust": 0.9
+                },
+                "test_at_max_length_pct": 0.35
+            }
+        },
+        "[deberta_len256] Entrenamiento": {
+            "status": "COMPLETED",
+            "start": 1794487140.823692,
+            "duration_s": 9569.14,
+            "error": null,
+            "summary": {
+                "global_step": 13008,
+                "train_loss": 0.5126,
+                "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\results\\deberta_len256\\checkpoint-11382"
+            }
+        },
+        "[deberta_len256] Guardado de Artefactos": {
+            "status": "COMPLETED",
+            "start": 1794496709.9620428,
+            "duration_s": 0.36,
+            "error": null,
+            "summary": {
+                "path": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\deberta_len256"
+            }
+        },
+        "[deberta_len256] Predicciones de Validación": {
+            "status": "COMPLETED",
+            "start": 1794496710.3179095,
+            "duration_s": 24.45,
+            "error": null,
+            "summary": {
+                "val_accuracy": 0.7845,
+                "val_macro_f1": 0.784,
+                "classes_predicted": "13/13"
+            }
+        },
+        "[deberta_len256] Inferencia en Test": {
+            "status": "COMPLETED",
+            "start": 1794496734.7668571,
+            "duration_s": 25.88,
+            "error": null,
+            "summary": {
+                "test_samples": 6501
+            }
+        },
+        "[deberta_len256] Evaluación Final": {
+            "status": "COMPLETED",
+            "start": 1794496760.645466,
+            "duration_s": 0.02,
+            "error": null,
+            "summary": {
+                "accuracy": 0.7779,
+                "macro_f1": 0.7772,
+                "weighted_f1": 0.7772
+            }
+        }
+    },
+    "artifacts": {
+        "bert_len256_dir": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\bert_len256",
+        "bert_len256_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\bert_len256_predictions.npz",
+        "bert_len256_metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\bert_len256_metrics.csv",
+        "bert_len256_confusion_matrix_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\bert_len256_confusion_matrix.csv",
+        "roberta_len256_dir": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\roberta_len256",
+        "roberta_len256_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\roberta_len256_predictions.npz",
+        "roberta_len256_metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\roberta_len256_metrics.csv",
+        "roberta_len256_confusion_matrix_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\roberta_len256_confusion_matrix.csv",
+        "deberta_len256_dir": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\models\\deberta_len256",
+        "deberta_len256_predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\deberta_len256_predictions.npz",
+        "deberta_len256_metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\deberta_len256_metrics.csv",
+        "deberta_len256_confusion_matrix_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\Experimento_2\\outputs\\deberta_len256_confusion_matrix.csv"
+    },
+    "metrics": {
+        "bert_len256_accuracy": 0.7816,
+        "bert_len256_macro_f1": 0.7817,
+        "bert_len256_weighted_f1": 0.7817,
+        "roberta_len256_accuracy": 0.7803,
+        "roberta_len256_macro_f1": 0.7798,
+        "roberta_len256_weighted_f1": 0.7798,
+        "deberta_len256_accuracy": 0.7779,
+        "deberta_len256_macro_f1": 0.7772,
+        "deberta_len256_weighted_f1": 0.7772
+    }
+}

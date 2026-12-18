@@ -1,0 +1,13 @@
+Kind,Version,Ensemble,Macro-F1,SD across seeds,Accuracy
+seeds of one model,original,BERT: 5 seeds,0.8101508557041323,,0.8104906937394247
+seeds of one model,original,RoBERTa: 5 seeds,0.8123090208873696,,0.8131056760498385
+seeds of one model,original,DeBERTa: 5 seeds,0.8214658347008765,,0.821873557914167
+architectures (per seed),original,3 models × 5 seeds,0.8187414761920484,0.0031148546203416854,0.819135517612675
+all runs,original,15 runs,0.8282939677256168,,0.8286417474234733
+seeds of one model,normalised,BERT: 5 seeds,0.8123570459843463,,0.8129518535609906
+seeds of one model,normalised,RoBERTa: 5 seeds,0.8056869895239177,,0.8066451315182279
+seeds of one model,normalised,DeBERTa: 5 seeds,0.815000583829172,,0.8152591908937087
+architectures (per seed),normalised,3 models × 5 seeds,0.8159237630614093,0.002490027707723352,0.8164897708044917
+all runs,normalised,15 runs,0.8266704317610661,,0.8271035225349946
+"both versions, architectures (per seed)",both,6 models × 5 seeds,0.823132354937193,0.0014825382457498105,0.8235963697892632
+"both versions, all runs",both,30 runs,0.8292377362072094,,0.8295646823565606

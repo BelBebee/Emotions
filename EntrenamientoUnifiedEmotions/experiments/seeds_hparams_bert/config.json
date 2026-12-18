@@ -1,0 +1,51 @@
+{
+  "model_id": "bert-base-uncased",
+  "baseline_seed": 42,
+  "seeds_new": [
+    43,
+    44
+  ],
+  "max_lengths": [
+    128,
+    256
+  ],
+  "base_hp": {
+    "lr": 2e-05,
+    "epochs": 8,
+    "weight_decay": 0.01
+  },
+  "hp_max_length": 128,
+  "hp_grid": [
+    {
+      "name": "lr2e-5_ep5",
+      "lr": 2e-05,
+      "epochs": 5,
+      "weight_decay": 0.01
+    },
+    {
+      "name": "lr1e-5_ep5",
+      "lr": 1e-05,
+      "epochs": 5,
+      "weight_decay": 0.01
+    },
+    {
+      "name": "lr3e-5_ep4",
+      "lr": 3e-05,
+      "epochs": 4,
+      "weight_decay": 0.01
+    },
+    {
+      "name": "lr2e-5_ep5_wd0.1",
+      "lr": 2e-05,
+      "epochs": 5,
+      "weight_decay": 0.1
+    }
+  ],
+  "batch_size": 32,
+  "grad_accum": 1,
+  "warmup_steps": 300,
+  "early_stopping_patience": 2,
+  "selection_metric": "f1_macro",
+  "n_boot": 1000,
+  "long_text_words": 100
+}

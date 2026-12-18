@@ -1,0 +1,73 @@
+{
+  "run_id": "unified_emotions_sentiments_deberta_lr5e-5_s45",
+  "overall_status": "SUCCESS",
+  "total_duration_s": 1111.38,
+  "timestamp": "2026-12-17T13:51:47.320628",
+  "stages": {
+    "Carga y Validación de Datos": {
+      "status": "COMPLETED",
+      "start": 1797510795.9382312,
+      "duration_s": 0.03,
+      "error": null,
+      "summary": {
+        "problem_type": "single_label_classification",
+        "n_labels": 2,
+        "train_rows": 52000,
+        "val_rows": 6466,
+        "test_rows": 6473
+      }
+    },
+    "Tokenización y Carga del Modelo": {
+      "status": "COMPLETED",
+      "start": 1797510795.9676492,
+      "duration_s": 2.66,
+      "error": null,
+      "summary": {
+        "model_id": "microsoft/deberta-v3-base",
+        "max_length": 128,
+        "train_at_max_len_pct": 2.61
+      }
+    },
+    "Entrenamiento": {
+      "status": "COMPLETED",
+      "start": 1797510798.625837,
+      "duration_s": 1096.69,
+      "error": null,
+      "summary": {
+        "global_step": 8125,
+        "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\checkpoints\\unified_emotions_sentiments_deberta_lr5e-5_s45\\checkpoint-4875"
+      }
+    },
+    "Evaluación Final": {
+      "status": "COMPLETED",
+      "start": 1797511895.3185632,
+      "duration_s": 11.66,
+      "error": null,
+      "summary": {
+        "val_accuracy": 0.9242,
+        "val_macro_f1": 0.924,
+        "test_accuracy": 0.9302,
+        "test_macro_f1": 0.9299,
+        "test_weighted_f1": 0.9302,
+        "test_macro_precision": 0.9293,
+        "test_macro_recall": 0.9308
+      }
+    }
+  },
+  "artifacts": {
+    "config": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_deberta_lr5e-5_s45_config.json",
+    "log_history": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_deberta_lr5e-5_s45_log_history.json",
+    "predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_deberta_lr5e-5_s45_predictions.npz",
+    "metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_deberta_lr5e-5_s45_metrics.csv",
+    "confusion_matrix": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\unified_emotions\\sentiments\\outputs\\unified_emotions_sentiments_deberta_lr5e-5_s45_confusion_matrix.csv"
+  },
+  "metrics": {
+    "val_accuracy": 0.9242,
+    "val_macro_f1": 0.924,
+    "test_accuracy": 0.9302,
+    "test_macro_f1": 0.9299,
+    "test_weighted_f1": 0.9302,
+    "test_macro_precision": 0.9293,
+    "test_macro_recall": 0.9308
+  }
+}

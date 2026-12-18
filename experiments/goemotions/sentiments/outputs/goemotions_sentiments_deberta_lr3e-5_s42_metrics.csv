@@ -1,0 +1,3 @@
+class,precision,recall,f1_score,support
+negative,0.8916,0.8941,0.8928,1067
+positive,0.9383,0.9367,0.9375,1833

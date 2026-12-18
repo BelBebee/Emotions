@@ -1,0 +1,13 @@
+class,tp,fp,fn,tn
+admiration,352,103,103,1275
+amusement,204,19,23,1587
+approval,221,168,80,1364
+caring,81,76,39,1637
+desire,40,8,31,1754
+excitement,47,59,38,1689
+gratitude,285,15,30,1503
+joy,103,54,44,1632
+love,182,42,25,1584
+optimism,108,68,50,1607
+pride,6,9,9,1809
+relief,5,11,5,1812

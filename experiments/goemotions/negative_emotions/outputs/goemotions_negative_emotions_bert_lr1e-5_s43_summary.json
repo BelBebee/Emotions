@@ -1,0 +1,75 @@
+{
+  "run_id": "goemotions_negative_emotions_bert_lr1e-5_s43",
+  "overall_status": "SUCCESS",
+  "total_duration_s": 117.79,
+  "timestamp": "2026-12-16T14:16:00.301985",
+  "stages": {
+    "Carga y Validación de Datos": {
+      "status": "COMPLETED",
+      "start": 1797426842.5142684,
+      "duration_s": 0.01,
+      "error": null,
+      "summary": {
+        "problem_type": "multi_label_classification",
+        "n_labels": 11,
+        "train_rows": 8133,
+        "val_rows": 1010,
+        "test_rows": 1067
+      }
+    },
+    "Tokenización y Carga del Modelo": {
+      "status": "COMPLETED",
+      "start": 1797426842.5262547,
+      "duration_s": 1.87,
+      "error": null,
+      "summary": {
+        "model_id": "bert-base-uncased",
+        "max_length": 64,
+        "train_at_max_len_pct": 0.01
+      }
+    },
+    "Entrenamiento": {
+      "status": "COMPLETED",
+      "start": 1797426844.3956544,
+      "duration_s": 115.02,
+      "error": null,
+      "summary": {
+        "global_step": 2040,
+        "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\checkpoints\\goemotions_negative_emotions_bert_lr1e-5_s43\\checkpoint-1785"
+      }
+    },
+    "Evaluación Final": {
+      "status": "COMPLETED",
+      "start": 1797426959.4118953,
+      "duration_s": 0.66,
+      "error": null,
+      "summary": {
+        "val_macro_f1": 0.6368,
+        "test_macro_f1": 0.5842,
+        "test_micro_f1": 0.6001,
+        "test_weighted_f1": 0.6023,
+        "test_samples_f1": 0.5917,
+        "test_macro_precision": 0.5884,
+        "test_macro_recall": 0.6079,
+        "test_subset_accuracy": 0.4086
+      }
+    }
+  },
+  "artifacts": {
+    "config": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_bert_lr1e-5_s43_config.json",
+    "log_history": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_bert_lr1e-5_s43_log_history.json",
+    "predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_bert_lr1e-5_s43_predictions.npz",
+    "metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_bert_lr1e-5_s43_metrics.csv",
+    "confusion_matrix": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_bert_lr1e-5_s43_confusion_matrix.csv"
+  },
+  "metrics": {
+    "val_macro_f1": 0.6368,
+    "test_macro_f1": 0.5842,
+    "test_micro_f1": 0.6001,
+    "test_weighted_f1": 0.6023,
+    "test_samples_f1": 0.5917,
+    "test_macro_precision": 0.5884,
+    "test_macro_recall": 0.6079,
+    "test_subset_accuracy": 0.4086
+  }
+}

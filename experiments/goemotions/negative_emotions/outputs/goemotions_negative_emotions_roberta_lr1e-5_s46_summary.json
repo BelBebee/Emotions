@@ -1,0 +1,75 @@
+{
+  "run_id": "goemotions_negative_emotions_roberta_lr1e-5_s46",
+  "overall_status": "SUCCESS",
+  "total_duration_s": 126.18,
+  "timestamp": "2026-12-17T11:11:46.165469",
+  "stages": {
+    "Carga y Validación de Datos": {
+      "status": "COMPLETED",
+      "start": 1797502179.9853067,
+      "duration_s": 0.01,
+      "error": null,
+      "summary": {
+        "problem_type": "multi_label_classification",
+        "n_labels": 11,
+        "train_rows": 8133,
+        "val_rows": 1010,
+        "test_rows": 1067
+      }
+    },
+    "Tokenización y Carga del Modelo": {
+      "status": "COMPLETED",
+      "start": 1797502179.997595,
+      "duration_s": 1.84,
+      "error": null,
+      "summary": {
+        "model_id": "roberta-base",
+        "max_length": 64,
+        "train_at_max_len_pct": 0.01
+      }
+    },
+    "Entrenamiento": {
+      "status": "COMPLETED",
+      "start": 1797502181.8424578,
+      "duration_s": 123.44,
+      "error": null,
+      "summary": {
+        "global_step": 2040,
+        "best_checkpoint": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\checkpoints\\goemotions_negative_emotions_roberta_lr1e-5_s46\\checkpoint-2040"
+      }
+    },
+    "Evaluación Final": {
+      "status": "COMPLETED",
+      "start": 1797502305.2808485,
+      "duration_s": 0.65,
+      "error": null,
+      "summary": {
+        "val_macro_f1": 0.6356,
+        "test_macro_f1": 0.5909,
+        "test_micro_f1": 0.6051,
+        "test_weighted_f1": 0.6081,
+        "test_samples_f1": 0.6172,
+        "test_macro_precision": 0.5514,
+        "test_macro_recall": 0.6529,
+        "test_subset_accuracy": 0.3852
+      }
+    }
+  },
+  "artifacts": {
+    "config": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_roberta_lr1e-5_s46_config.json",
+    "log_history": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_roberta_lr1e-5_s46_log_history.json",
+    "predictions": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_roberta_lr1e-5_s46_predictions.npz",
+    "metrics_csv": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_roberta_lr1e-5_s46_metrics.csv",
+    "confusion_matrix": "C:\\Users\\bel\\Desktop\\GIM\\Emociones\\experiments\\goemotions\\negative_emotions\\outputs\\goemotions_negative_emotions_roberta_lr1e-5_s46_confusion_matrix.csv"
+  },
+  "metrics": {
+    "val_macro_f1": 0.6356,
+    "test_macro_f1": 0.5909,
+    "test_micro_f1": 0.6051,
+    "test_weighted_f1": 0.6081,
+    "test_samples_f1": 0.6172,
+    "test_macro_precision": 0.5514,
+    "test_macro_recall": 0.6529,
+    "test_subset_accuracy": 0.3852
+  }
+}
